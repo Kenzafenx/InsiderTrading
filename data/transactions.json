@@ -1,5 +1,26 @@
 [
   {
+    "id": "sofina-68",
+    "ticker": "SOF.BR",
+    "issuer_name": "SOFINA",
+    "person": "Boël Harold",
+    "declarer_type": "Member of administrative management or supervisory body",
+    "publication_date": "2026-11-30",
+    "transaction_date": "2026-11-27",
+    "type_raw": "Purchase / Acquisition",
+    "type": "BUY",
+    "included": false,
+    "specifications": "Transaction linked to remuneration package: acceptance and exercise of options/warrants, as well as the sale of shares stemming from the exercise",
+    "instrument_type": "Options /warrants for employees or managers",
+    "isin": "BE0003717312",
+    "currency": "EUR",
+    "quantity": 20000.0,
+    "price": 0.0,
+    "amount": 0.0,
+    "detail_url": "https://www.fsma.be/en/manager-transaction/sofina-68",
+    "scraped_at": "2026-11-30T18:46:00.709974+00:00"
+  },
+  {
     "id": "sofina-80",
     "ticker": "SOF.BR",
     "issuer_name": "SOFINA",
