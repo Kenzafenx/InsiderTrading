@@ -1,5 +1,26 @@
 [
   {
+    "id": "sofina-56",
+    "ticker": "SOF.BR",
+    "issuer_name": "SOFINA",
+    "person": "Tombeur Maxence",
+    "declarer_type": "Senior executive",
+    "publication_date": "2026-12-03",
+    "transaction_date": "2026-12-02",
+    "type_raw": "Sale / Disposal",
+    "type": "SELL",
+    "included": true,
+    "specifications": "Transactions in shares or untis of (alternative) investment funds",
+    "instrument_type": "Share",
+    "isin": "BE0003717312",
+    "currency": "EUR",
+    "quantity": null,
+    "price": 277.61,
+    "amount": 791.0,
+    "detail_url": "https://www.fsma.be/en/manager-transaction/sofina-56",
+    "scraped_at": "2026-12-04T14:32:34.893717+00:00"
+  },
+  {
     "id": "sofina-68",
     "ticker": "SOF.BR",
     "issuer_name": "SOFINA",
