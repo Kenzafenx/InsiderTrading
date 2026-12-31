@@ -1,5 +1,26 @@
 [
   {
+    "id": "montea-73",
+    "ticker": "MONT.BR",
+    "issuer_name": "MONTEA",
+    "person": "Montanus Cedric",
+    "declarer_type": "Person closely associated to a senior executive",
+    "publication_date": "2026-12-30",
+    "transaction_date": "2026-12-25",
+    "type_raw": "Sale / Disposal",
+    "type": "SELL",
+    "included": true,
+    "specifications": null,
+    "instrument_type": "Share",
+    "isin": "BE0003853703",
+    "currency": "EUR",
+    "quantity": 2260.0,
+    "price": 73.9,
+    "amount": 167103.0,
+    "detail_url": "https://www.fsma.be/en/manager-transaction/montea-73",
+    "scraped_at": "2026-12-31T14:05:00.428033+00:00"
+  },
+  {
     "id": "sofina-56",
     "ticker": "SOF.BR",
     "issuer_name": "SOFINA",
